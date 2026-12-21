@@ -1,0 +1,17 @@
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.exe
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.deps.json
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.runtimeconfig.json
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.runtimeconfig.dev.json
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Flawsome Bot.pdb
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.AssemblyInfoInputs.cache
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.AssemblyInfo.cs
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.csproj.CoreCompileInputs.cache
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.sourcelink.json
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\refint\Flawsome Bot.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.pdb
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.genruntimeconfig.cache
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\ref\Flawsome Bot.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome.A83B8962.Up2Date

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Flawsome Bot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f5cfa57f7c1ea3081e5c7cab70bb41868e4d45d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Flawsome Bot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Flawsome Bot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
