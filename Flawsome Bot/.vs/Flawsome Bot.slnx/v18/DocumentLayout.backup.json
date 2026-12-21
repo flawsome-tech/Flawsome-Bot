@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jdogr\\OneDrive\\Documents\\GitHub\\Flawsome-Bot\\Flawsome Bot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B3277DA-D249-494A-9E96-4420E20CB1A2}|Flawsome Bot.csproj|c:\\users\\jdogr\\onedrive\\documents\\github\\flawsome-bot\\flawsome bot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B3277DA-D249-494A-9E96-4420E20CB1A2}|Flawsome Bot.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jdogr\\OneDrive\\Documents\\GitHub\\Flawsome-Bot\\Flawsome Bot\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jdogr\\OneDrive\\Documents\\GitHub\\Flawsome-Bot\\Flawsome Bot\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T15:53:44.678Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
