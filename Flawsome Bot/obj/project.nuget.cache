@@ -1,8 +1,19 @@
 {
   "version": 2,
-  "dgSpecHash": "a0Qct7Nbwwo=",
+  "dgSpecHash": "DU26Ba2IhXs=",
   "success": true,
   "projectFilePath": "C:\\Users\\jdogr\\OneDrive\\Documents\\GitHub\\Flawsome-Bot\\Flawsome Bot\\Flawsome Bot.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net\\3.20.2\\discord.net.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.commands\\3.20.2\\discord.net.commands.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.core\\3.20.2\\discord.net.core.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.dave\\3.20.2\\discord.net.dave.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.interactions\\3.20.2\\discord.net.interactions.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.rest\\3.20.2\\discord.net.rest.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.webhook\\3.20.2\\discord.net.webhook.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\discord.net.websocket\\3.20.2\\discord.net.websocket.3.20.2.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\jdogr\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
   "logs": []
 }
