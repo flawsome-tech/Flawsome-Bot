@@ -15,3 +15,13 @@ C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net
 C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.genruntimeconfig.cache
 C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\ref\Flawsome Bot.dll
 C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome.A83B8962.Up2Date
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\obj\Debug\net10.0\Flawsome Bot.csproj.AssemblyReference.cache
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Commands.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Core.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Dave.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Interactions.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Rest.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.Webhook.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Discord.Net.WebSocket.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\jdogr\OneDrive\Documents\GitHub\Flawsome-Bot\Flawsome Bot\bin\Debug\net10.0\Newtonsoft.Json.dll
